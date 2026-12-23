@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Game Launcher
+Comment=Launch Windows games via Wine/Proton
+Exec=rgl
+Icon=applications-games
+Categories=Game;
+Terminal=false
